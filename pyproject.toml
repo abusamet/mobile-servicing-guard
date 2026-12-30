@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mobile-servicing-guard"
+version = "0.1.0"
+description = "Offline job-card audit for Bangladesh mobile servicing shops: estimate overruns, advances, overdue/uncollected phones, balances, refunds, warranty windows, EN/BN drafts."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "mobile-repair", "servicing", "job-card", "small-business", "audit"]
+
+[project.scripts]
+mobile-servicing-guard = "mobile_servicing_guard.cli:main"
+
+[tool.setuptools]
+packages = ["mobile_servicing_guard"]
