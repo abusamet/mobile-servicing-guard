@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e3a"/>
+      <stop offset="1" stop-color="#123a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect x="0" y="308" width="1200" height="12" fill="#c9a227"/>
+  <g transform="translate(90,60)">
+    <rect x="0" y="0" width="110" height="200" rx="16" fill="none" stroke="#c9a227" stroke-width="6"/>
+    <rect x="14" y="26" width="82" height="130" rx="6" fill="#1d4e89"/>
+    <path d="M28 120 L52 84 L70 104 L86 70" fill="none" stroke="#7fd4c1" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="55" cy="178" r="8" fill="#c9a227"/>
+  </g>
+  <text x="260" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">mobile-servicing-guard</text>
+  <text x="262" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#bcd3f2">Job-card audit for Bangladesh mobile repair shops</text>
+  <text x="262" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#7fd4c1">Overruns · advances · uncollected phones · warranty — offline, EN/BN</text>
+</svg>
