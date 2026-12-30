@@ -1,0 +1,9 @@
+job_id,customer,phone,device,imei,fault,technician,received_date,promised_date,status,estimate_tk,approved_max_tk,advance_tk,final_tk,paid_tk,checking_fee_tk,parts,condition_noted,accessories,delivered_date,warranty_days
+JC-101,Rahim Uddin,01711000001,Samsung Galaxy A15,351111111111111,Display black,Rasel,2026-12-28,2026-12-30,repairing,4500,4500,2000,0,0,200,display,yes,SIM tray,,30
+JC-102,Sharmin Akter,01822000002,Redmi Note 12,352222222222222,Battery swelling,Rasel,2026-12-20,2026-12-23,ready,1800,1800,1000,1800,0,200,battery,yes,cover,,30
+JC-103,Tanvir Hasan,01933000003,iPhone 11,353333333333333,Charging port loose,Kamal,2026-11-15,2026-11-20,waiting_part,6500,6500,1000,0,0,300,charging board,no,charger,,0
+JC-104,Nusrat Jahan,01644000004,Realme C55,354444444444444,Water damage,Kamal,2026-12-26,2026-12-29,delivered,3000,3000,1500,4200,1000,300,mainboard repair,yes,SIM,2026-12-29,7
+JC-105,Arif Chowdhury,01555000005,Infinix Hot 40,355555555555555,Speaker noise,Rasel,2026-12-18,2026-12-21,declined,1200,1200,1000,0,0,200,,yes,cover,,0
+JC-106,Farhana Islam,01766000006,Samsung Galaxy A15,351111111111111,Touch not working,Kamal,2026-12-29,2027-01-02,received,4500,4500,2500,0,0,200,display,yes,SIM tray,,30
+JC-107,Sumon Das,01877000007,Vivo Y22,,Software hang,Rasel,2026-12-29,,checking,800,800,0,0,0,200,,no,,,0
+JC-108,Mitu Rani,01988000008,Oppo A58,358888888888888,Camera blur,Kamal,2026-12-10,2026-12-14,delivered,2200,2500,2200,2200,0,200,camera module,yes,cover,2026-12-14,30
